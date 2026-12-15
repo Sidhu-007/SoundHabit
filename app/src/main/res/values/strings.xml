@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name" translatable="false">SoundHabit</string>
+    <string name="monitoring_title">SoundHabit monitoring</string>
+</resources>

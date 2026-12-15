@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Headphone band -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#64E8C1"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M32,62 L32,52 A22,22 0,0 1,76,52 L76,62" />
+
+    <!-- Ear cushions -->
+    <path
+        android:fillColor="#64E8C1"
+        android:pathData="M32,54 Q29,54 29,57 L29,67 Q29,71 33,71 L35,71 Q39,71 39,67 L39,58 Q39,54 35,54 Z M73,54 Q69,54 69,58 L69,67 Q69,71 73,71 L75,71 Q79,71 79,67 L79,57 Q79,54 76,54 Z" />
+
+    <!-- Clock outline -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#64E8C1"
+        android:strokeWidth="2.5"
+        android:pathData="M64,61 A10,10 0,1 1,44,61 A10,10 0,1 1,64,61" />
+
+    <!-- Clock hands -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#64E8C1"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M54,55 L54,61 L59,64" />
+
+</vector>
