@@ -47,3 +47,11 @@ Bluetooth connection access lets the app observe connected audio devices. Notifi
 ## Current limits
 
 This is a personal prototype, not a medical or hearing-safety product. It does not measure acoustic loudness, guarantee headphone-versus-speaker classification, or confirm playback.
+
+
+<img width="220" alt="SoundHabit screenshot 1" src="https://github.com/user-attachments/assets/f08347cc-763e-46e4-a970-dbff9f192465" />
+<img width="220" alt="SoundHabit screenshot 2" src="https://github.com/user-attachments/assets/cc2db8e5-da00-430f-83fa-0f5726d0f883" />
+<img width="220" alt="SoundHabit screenshot 3" src="https://github.com/user-attachments/assets/34293221-f479-4375-af8a-3a7eca96e5fa" />
+<img width="220" alt="SoundHabit screenshot 4" src="https://github.com/user-attachments/assets/f7ebe970-9704-4900-85be-7dd52be07bdc" />
+<img width="220" alt="SoundHabit screenshot 5" src="https://github.com/user-attachments/assets/e77e2a99-8c81-4643-bee9-a3776e2584b5" />
+<img width="400" alt="SoundHabit landscape screenshot" src="https://github.com/user-attachments/assets/5beb4886-45f1-4c55-a5e8-790d5ba27d8d" />
